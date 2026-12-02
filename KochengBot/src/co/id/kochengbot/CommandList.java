@@ -1061,7 +1061,7 @@ public class CommandList extends ListenerAdapter {
     public void onReady(@NotNull ReadyEvent event) {
 		
 	    ZonedDateTime now = ZonedDateTime.now(ZoneId.of("Asia/Tokyo"));
-	    ZonedDateTime nextFirstLesson = now.withHour(1).withMinute(0).withSecond(0);
+	    ZonedDateTime nextFirstLesson = now.withHour(10).withMinute(0).withSecond(0);
 	    if (now.compareTo(nextFirstLesson) > 0) {
 	        nextFirstLesson = nextFirstLesson.plusDays(1);
 	    }
